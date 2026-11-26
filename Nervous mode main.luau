@@ -139,7 +139,7 @@ game.ReplicatedStorage.GameData.DoorsOpened.Changed:Connect(function()
         if number == 1 then
             task.spawn(function()
                 while true do
-                    task.wait(180)
+                    task.wait(100000)
                     IsTimerFinished = true
                 end
             end)
